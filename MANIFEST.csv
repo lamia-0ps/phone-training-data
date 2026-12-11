@@ -1,0 +1,49 @@
+path,bytes,mb,sha256,flag
+[REDACTED-CREDENTIAL-FILE],206,0.0,28440fbb7dc7c78a,CREDENTIAL - NOT UPLOADED (GitHub recovery codes)
+[REDACTED-CREDENTIAL-FILE],206,0.0,28440fbb7dc7c78a,CREDENTIAL - NOT UPLOADED (duplicate)
+/sdcard/Download/phone-training-data/merged.clean.part-02.txt,20971480,20.0,756058387dc89af1,
+/sdcard/Download/phone-training-data/merged.clean.part-01.txt,20971387,20.0,e00b90554e126105,
+/sdcard/Download/long_dialogues_dataset.txt,12602027,12.02,5fa498f163585cc6,
+/sdcard/Download/uncommon_long_dialogues_dataset_12mb.txt,12582832,12.0,b2391613a294d3c3,
+/sdcard/Download/phone-training-data/merged.clean.part-03.txt,10284303,9.81,e0663fc048877449,
+/sdcard/cli/ai-dataset-synthetic.txt,10000210,9.54,7b9ac5faaa80bafe,
+/sdcard/Download/english_llm_dataset.jsonl (1).txt,8500188,8.11,7481268f80642982,
+/sdcard/Download/archive/llms-full.txt,6879260,6.56,7ea0f6d00f3da774,
+/sdcard/Download/pdf24_converted (1)/harrypotter.txt,6551769,6.25,c8eef58fc24d0fe6,COPYRIGHT: commercial novel - NOT UPLOADED
+/sdcard/Download/training_log_handling_system_beat.txt,6300987,6.01,5558f2f17376ce45,personal experiment log - NOT UPLOADED
+/sdcard/Download/pdf24_converted (2)/ESV Bible.txt,4376732,4.17,2154eb3e3ec6ec77,COPYRIGHT: ESV translation - NOT UPLOADED
+/sdcard/Download/pdf24_converted (1)/the-complete-sherlock-holmes.txt,3699615,3.53,a5dd180eb317938d,public domain (Conan Doyle)
+/sdcard/cli/gopbiri.txt,2111086,2.01,b9bd04738a153696,
+/sdcard/Download/corpus.txt,2039423,1.94,e91263593454901f,
+/sdcard/Download/svg.txt,1360560,1.3,556e6d3bd4385854,"SVG source, not prose - NOT UPLOADED"
+/sdcard/Download/English-Quran-plain-text.txt,869732,0.83,abb9f5a111aebeb1,check translation licence
+/sdcard/Download/AI Generated Dataset.txt,327515,0.31,060ee3ab3997e056,
+/sdcard/Download/pdf24_converted (1)/CC_SherlockHolmes_Reader_W1.txt,227394,0.22,2ec8f4f573ad06a0,public domain (Conan Doyle)
+/sdcard/Download/pdf24_converted (2)/How now, brown cow__ English pronunciation_text (1).txt,205230,0.2,ff15ee4b42f31223,COPYRIGHT: textbook - NOT UPLOADED
+/sdcard/Download/tool-result (2).txt,100003,0.1,384991a5e34815e7,agent output dump
+/sdcard/Download/tool-result (1).txt,72046,0.07,323822b16e6f0a00,agent output dump
+/sdcard/Download/Quick Share/MASTER_PROMPT (1).txt,57271,0.05,e79d54cdcbeef0ce,personal prompt - review before publishing
+/sdcard/Download/tool-result.txt,53971,0.05,3f66ce9ef1cee2a7,agent output dump
+/sdcard/Download/ai_studio_code.txt,44909,0.04,a137053a1f946c16,
+/sdcard/Download/data.txt,35394,0.03,b7d14a67ea6a6960,
+/sdcard/Download/english_llm_dataset.jsonl.txt,34871,0.03,aac7f2bf8cb799c4,
+/sdcard/Download/pdf24_converted (1)/1609.09430v2.txt,27906,0.03,9e52dc11282cf21f,derived from PDFs
+/sdcard/.sketchware/debug.txt,24330,0.02,931a22f4213ce92a,app debug log
+/sdcard/cli/REA-README.txt,19045,0.02,5179214967068f56,
+/sdcard/cli/ai-dataset.txt,18633,0.02,18169fc167f8a0e1,
+/sdcard/Download/pdf24_converted (1)/UDYOG_Form_National_Phase.txt,15562,0.01,9cc8a3c1f541335e,derived from PDFs
+/sdcard/Download/train_24m_llm_colab.ipynb.txt,13145,0.01,d0ed04fe8dfe5779,
+/sdcard/cli/_apps.txt,12375,0.01,0e131ba84ef4afb0,
+/sdcard/cli/cityblock/ANALYSIS.txt,9786,0.01,d2216b711adf17e5,
+/sdcard/cli/REA-MCP-vs-CLI.txt,8087,0.01,85fd6d5440e810ec,
+/sdcard/cli/ai-dataset-README.txt,7352,0.01,ee991e7394e52712,
+/sdcard/cli/cityblock-README.txt,6260,0.01,a7173c091f176c57,
+/sdcard/cli/COMMANDS.txt,5499,0.01,7f116878fb6e330a,
+/sdcard/cli/HERMES-INSTALL.txt,5054,0.0,3779d12554fa1a43,
+/sdcard/cli/START-PHONE.txt,4205,0.0,bf62bee9167081c8,
+/sdcard/dup-files-report.txt,518,0.0,2fdc1e55f35a9a38,
+/root/chrome_url.txt,122,0.0,a5e1b8aa33bb35c7,
+/sdcard/Download/_.admaster/._u_i_d_f_k.txt,108,0.0,029c9f872618170a,
+/root/chrome_ver.txt,15,0.0,b65a7a2745dc1e8d,
+/sdcard/Download/pdf24_converted (1)/উপবৃত্তি-ফরম-pages-deleted.txt,3,0.0,f1945cd6c19e56b3,derived from PDFs
+/sdcard/Gemini/gemini_test_file.txt,0,0.0,e3b0c44298fc1c14,empty file
